@@ -1,0 +1,474 @@
+{
+  "metadata": {
+    "company": "Error Makes Clever",
+    "website": "https://www.errormakesclever.com/",
+    "collected_on": "2026-12-10",
+    "purpose": "Company intelligence dashboard",
+    "notes": [
+      "Metrics are company-reported and not independently audited.",
+      "Metrics may have been updated at different times.",
+      "Unknown or unverified values are null.",
+      "Learners/alumni are not represented as company employees."
+    ]
+  },
+  "company": {
+    "name": "Error Makes Clever",
+    "logo": "/static/images/logo.webp",
+    "short_name": "EMC",
+    "industry": "Education",
+    "categories": [
+      "EdTech",
+      "Technology Education",
+      "E-learning",
+      "Professional Training"
+    ],
+    "founded_year": 2023,
+    "company_size_linkedin": "11-50 employees",
+    "headquarters": {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India",
+      "address": "SSPDL IT Park, Gamma Block, 3rd Floor, SSPDL Alpha City IT Park, OMR Navalur, Chennai, Tamil Nadu 600130, India"
+    },
+    "description": "Technology education company teaching software and corporate technologies, with a strong focus on accessible Tamil-language learning, live bootcamps, practical projects, mentoring and career support.",
+    "mission": "Make technology simple and unforgettable while helping learners build technical skills and professional confidence.",
+    "business_model": [
+      "Paid live bootcamps",
+      "Online and offline training",
+      "Workshops and masterclasses",
+      "Free YouTube education content",
+      "Career guidance and placement assistance"
+    ],
+    "contact": {
+      "email": "enquiry@errormakesclever.com",
+      "phone": "+91 63800 85196",
+      "location": "Chennai, Tamil Nadu, India"
+    },
+    "website": "https://www.errormakesclever.com/",
+    "linkedin": "https://in.linkedin.com/company/errormakesclever"
+  },
+  "leadership": [
+    {
+      "name": "Agnel John",
+      "image": "/static/images/agnel-john.jpg",
+      "position": "Founder & CEO",
+      "profile_url": "https://in.linkedin.com/in/theagneljohn",
+      "background": [
+        "Former software engineer at Accenture, as described in company material",
+        "Founded Error Makes Clever in 2023",
+        "Technology educator and public speaker"
+      ],
+      "expertise": [
+        "Full-stack web development",
+        "Technology education",
+        "Live mentor-led teaching",
+        "Career guidance"
+      ],
+      "recognition_claims": [
+        "YouTube Creator Award",
+        "TEDx MIT, Anna University recognition",
+        "Promising Tech Educator recognition by Social Eagle",
+        "AIESEC Creator for Change recognition"
+      ],
+      "sources": [
+        "https://www.errormakesclever.com/",
+        "https://www.errormakesclever.com/Full%20Stack%20Web%20Development%20Course%20-%20Brochure.pdf",
+        "https://in.linkedin.com/in/theagneljohn"
+      ]
+    },
+    {
+      "name": "Richa Marcia",
+      "image": "/static/images/richa-marcia.jpg",
+      "position": "Co-Founder & Managing Director",
+      "profile_url": "https://www.linkedin.com/in/richamarcia/",
+      "previous_company_reported": "Honeywell",
+      "source": "https://www.errormakesclever.com/aifullstack-bootcamp",
+      "notes": "Role and former-company association are stated on the official company program page; personal profile URL not verified."
+    },
+    {
+      "name": "Robin Sebastian",
+      "image": "/static/images/robin-sebastian.jpg",
+      "position": "Chief Operating Officer",
+      "profile_url": null,
+      "previous_company_reported": "NVIDIA",
+      "source": "https://www.errormakesclever.com/aifullstack-bootcamp",
+      "notes": "Role and former-company association are stated on the official company program page; personal profile URL not verified."
+    }
+  ],
+  "other_linkedin_employee_names": [
+    {
+      "name": "Vidhya B",
+      "position": null,
+      "profile_url": null
+    },
+    {
+      "name": "Robin D Sebastian",
+      "position": null,
+      "profile_url": null
+    }
+  ],
+  "domains": [
+    {
+      "name": "EdTech and E-learning",
+      "description": "Technology education through live classes, recorded lessons, bootcamps and online content."
+    },
+    {
+      "name": "Full-stack software development",
+      "description": "Frontend/backend web development training, including MERN, React, Next.js, Node.js and PostgreSQL."
+    },
+    {
+      "name": "AI application development",
+      "description": "Training focused on building AI-powered applications and integrating AI features into web applications."
+    },
+    {
+      "name": "Cloud computing",
+      "description": "AWS cloud fundamentals, deployment and cloud application workflows."
+    },
+    {
+      "name": "DevOps and automation",
+      "description": "Linux, Git, CI/CD, Jenkins, Docker, Kubernetes and Terraform."
+    },
+    {
+      "name": "Career development",
+      "description": "Mentoring, portfolio projects, mock interviews, resume reviews, LinkedIn guidance and placement assistance."
+    },
+    {
+      "name": "Digital content education",
+      "description": "Tamil-language technology tutorials and educational content on YouTube and social platforms."
+    }
+  ],
+  "programs": [
+    {
+      "name": "AI Full Stack Developer Bootcamp",
+      "format": "Live online",
+      "duration": "4 months + 1-month internship",
+      "topics": [
+        "React",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL",
+        "AI features",
+        "Docker",
+        "Deployment"
+      ],
+      "url": "https://www.errormakesclever.com/aifullstack-bootcamp"
+    },
+    {
+      "name": "Full Stack Web Development Bootcamp",
+      "format": "In-person classroom",
+      "duration": null,
+      "topics": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js",
+        "Hands-on projects",
+        "Placement assistance"
+      ],
+      "url": "https://www.errormakesclever.com/"
+    },
+    {
+      "name": "DevOps with AWS Cloud Bootcamp",
+      "format": "Online",
+      "duration": "4 months",
+      "topics": [
+        "Linux",
+        "Git",
+        "Jenkins",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS"
+      ],
+      "url": "https://www.errormakesclever.com/"
+    },
+    {
+      "name": "AI Full Stack Masterclass",
+      "format": "Live workshop/masterclass",
+      "duration": "Single live session (as advertised)",
+      "topics": [
+        "AI-powered app development"
+      ],
+      "url": "https://www.errormakesclever.com/"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "YouTube subscribers",
+      "value": 1200000,
+      "display": "1.2M+",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Worldwide views",
+      "value": 47000000,
+      "display": "47M+",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Learners taught",
+      "value": 15000,
+      "display": "15,000+",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Learners placed in tech roles",
+      "value": 2500,
+      "display": "2,500+",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Average salary hike after program",
+      "value": 40,
+      "unit": "percent",
+      "display": "40%",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Highest package",
+      "value": 15,
+      "unit": "LPA INR",
+      "display": "15 LPA",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Hiring companies",
+      "value": 350,
+      "display": "350+",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Google reviews",
+      "value": 1200,
+      "display": "1,200+",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Student rating",
+      "value": 4.7,
+      "unit": "out of 5",
+      "display": "4.7/5",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    },
+    {
+      "name": "Learner countries",
+      "value": 30,
+      "display": "30+ countries",
+      "source": "Official homepage",
+      "as_of": "2026-12-10",
+      "kind": "company-reported"
+    }
+  ],
+  "learner_demographics": [
+    {
+      "segment": "College students",
+      "percentage": 38
+    },
+    {
+      "segment": "Freshers / first job seekers",
+      "percentage": 27
+    },
+    {
+      "segment": "Working professionals",
+      "percentage": 21
+    },
+    {
+      "segment": "Career switchers",
+      "percentage": 14
+    }
+  ],
+  "learner_career_examples": [
+    {
+      "name": "Yogeshwari",
+      "role": "Software Engineer",
+      "employer": "TCS"
+    },
+    {
+      "name": "Mohamed Firas",
+      "role": "Software Engineer",
+      "employer": "Cognizant"
+    },
+    {
+      "name": "Mohamed Fazil",
+      "role": "Junior Developer",
+      "employer": "le grande classe, France"
+    },
+    {
+      "name": "Harish K",
+      "role": "Intern",
+      "employer": "HandBuildApps"
+    },
+    {
+      "name": "Navin",
+      "role": "Front-End Developer",
+      "employer": "Kriya & Reeths"
+    },
+    {
+      "name": "Mohamed Amjad",
+      "role": "Full Stack learner",
+      "employer": "Enhub.ai"
+    },
+    {
+      "name": "Syed Imran",
+      "role": "Developer",
+      "employer": "US startup"
+    },
+    {
+      "name": "Jerlin",
+      "role": "Intern",
+      "employer": "nStore Technologies"
+    },
+    {
+      "name": "Vignesh",
+      "role": "Front-End Developer",
+      "employer": "VPRS Solutions"
+    },
+    {
+      "name": "Amal Josen",
+      "role": "Freelance Developer",
+      "employer": "Webszpot"
+    },
+    {
+      "name": "Kirthi Kumar",
+      "role": "Associate Cloud Engineer",
+      "employer": "Enhub.ai"
+    },
+    {
+      "name": "Mustafa",
+      "role": "Full Stack Engineer",
+      "employer": "People Consultancy"
+    }
+  ],
+  "learner_employer_brands_mentioned": [
+    "TCS",
+    "Cognizant",
+    "People Consultancy",
+    "nStore Technologies",
+    "Handbuilt Apps",
+    "7Eagle",
+    "Zoho",
+    "Freshworks",
+    "Infosys",
+    "Accenture",
+    "HCLTech",
+    "Wipro",
+    "Capgemini",
+    "LTIMindtree"
+  ],
+  "certifications_and_partnerships": [
+    {
+      "name": "ISO 9001:2015",
+      "type": "Quality certification claim",
+      "source": "Official website"
+    },
+    {
+      "name": "Startup India / DPIIT recognition",
+      "type": "Startup recognition claim",
+      "source": "Official website"
+    },
+    {
+      "name": "MSME Udyam registration",
+      "type": "Business registration claim",
+      "source": "Official website"
+    },
+    {
+      "name": "VGTS",
+      "type": "Industry/program partnership",
+      "source": "Official website"
+    }
+  ],
+  "social_links": {
+    "linkedin_company": "https://in.linkedin.com/company/errormakesclever",
+    "linkedin_founder": "https://in.linkedin.com/in/theagneljohn",
+    "youtube": "https://www.youtube.com/@ErrorMakesClever",
+    "linktree": "https://linktr.ee/errormakesclever",
+    "instagram": null,
+    "facebook": null,
+    "founder_x_twitter": "https://x.com/theagneljohn",
+    "podcast": {
+      "name": "Valley in the Making",
+      "url": null
+    }
+  },
+  "sources": [
+    {
+      "title": "Official company homepage",
+      "url": "https://www.errormakesclever.com/",
+      "used_for": [
+        "Company description",
+        "programs",
+        "metrics",
+        "leadership",
+        "contact",
+        "learner outcomes"
+      ]
+    },
+    {
+      "title": "Official AI Full Stack Bootcamp page",
+      "url": "https://www.errormakesclever.com/aifullstack-bootcamp",
+      "used_for": [
+        "Agnel John",
+        "Richa Marcia",
+        "Robin Sebastian",
+        "leadership roles"
+      ]
+    },
+    {
+      "title": "Company LinkedIn page",
+      "url": "https://in.linkedin.com/company/errormakesclever",
+      "used_for": [
+        "Industry",
+        "founded year",
+        "company size",
+        "headquarters"
+      ]
+    },
+    {
+      "title": "Founder LinkedIn profile",
+      "url": "https://in.linkedin.com/in/theagneljohn",
+      "used_for": [
+        "Founder profile link"
+      ]
+    },
+    {
+      "title": "Official Linktree",
+      "url": "https://linktr.ee/errormakesclever",
+      "used_for": [
+        "Social destinations and channel claims"
+      ]
+    },
+    {
+      "title": "Full Stack course brochure",
+      "url": "https://www.errormakesclever.com/Full%20Stack%20Web%20Development%20Course%20-%20Brochure.pdf",
+      "used_for": [
+        "Founder background and recognition claims"
+      ]
+    },
+    {
+      "title": "Founder public LinkedIn post",
+      "url": "https://www.linkedin.com/posts/theagneljohn_i-decided-to-quit-in-april-2023-i-decided-activity-7274263126278074368-cE22",
+      "used_for": [
+        "Founder account of starting the company and 2024 growth milestones"
+      ]
+    }
+  ]
+}

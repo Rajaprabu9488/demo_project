@@ -1,0 +1,458 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>{{ company.name }} | Intelligence Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', path='style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <img
+                src="{{ company.logo }}"
+                alt="{{ company.name }} logo"
+                class="company-logo"/>
+            <div>
+                <h2>Company Intel</h2>
+                <small>Business intelligence</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#overview" class="nav-link active">
+                <i data-lucide="layout-dashboard"></i>
+                Overview
+            </a>
+
+            <a href="#leadership" class="nav-link">
+                <i data-lucide="users"></i>
+                Leadership
+            </a>
+
+            <a href="#domains" class="nav-link">
+                <i data-lucide="network"></i>
+                Domains
+            </a>
+
+            <a href="#programs" class="nav-link">
+                <i data-lucide="graduation-cap"></i>
+                Programs
+            </a>
+
+            <a href="#students" class="nav-link">
+                <i data-lucide="briefcase-business"></i>
+                Career Outcomes
+            </a>
+
+            <a href="#social" class="nav-link">
+                <i data-lucide="share-2"></i>
+                Social Links
+            </a>
+
+            <a href="#sources" class="nav-link">
+                <i data-lucide="book-open"></i>
+                Sources
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            Data loaded from JSON
+        </div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">
+                    Intelligence / Company Profile
+                </span>
+                <h1>{{ company.name }}</h1>
+            </div>
+
+            <a class="button primary"
+               href="{{ company.website }}"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit Website ↗
+            </a>
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section id="overview">
+
+            <div class="hero">
+                <div>
+                    <span class="tag">COMPANY PROFILE</span>
+
+                    <h2>{{ company.name }}</h2>
+
+                    <p>{{ company.description }}</p>
+
+                    <div class="hero-details">
+                        <span>📍 {{ company.headquarters.city }},
+                            {{ company.headquarters.country }}</span>
+
+                        <span>📅 Founded {{ company.founded_year }}</span>
+
+                        <span>🏢 {{ company.company_size_linkedin }}</span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a class="button primary"
+                           href="{{ company.website }}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Official Website ↗
+                        </a>
+
+                        <a class="button secondary"
+                           href="{{ company.linkedin }}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn ↗
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-symbol">EMC</div>
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">COMPANY PERFORMANCE</span>
+                    <h2>Key Statistics</h2>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+
+                {% for metric in metrics %}
+                <div class="stat-card">
+                    <div class="stat-icon">↗</div>
+
+                    <h3>{{ metric.display }}</h3>
+
+                    <p>{{ metric.name }}</p>
+
+                    <small>
+                        {{ metric.kind | default("Company reported") }}
+                    </small>
+                </div>
+                {% endfor %}
+
+            </div>
+
+        </section>
+
+
+        <!-- LEADERSHIP -->
+        <section class="section" id="leadership">
+    <div class="section-header">
+        <div>
+            <span class="section-tag">OUR TEAM</span>
+            <h2>Leadership & Key People</h2>
+            <p>Meet the people behind Error Makes Clever.</p>
+        </div>
+    </div>
+
+    <div class="people-grid">
+        {% for person in leadership %}
+        <div class="person-card">
+
+            <div class="person-image">
+                {% if person.image %}
+                <img
+                    src="{{ person.image }}"
+                    alt="{{ person.name }}"
+                    loading="lazy"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                >
+                <div class="image-fallback">
+                    {{ person.name[:1] }}
+                </div>
+                {% else %}
+                <div class="image-fallback">
+                    {{ person.name[:1] }}
+                </div>
+                {% endif %}
+            </div>
+
+            <div class="person-info">
+                <h3>{{ person.name }}</h3>
+                <p class="person-role">{{ person.role }}</p>
+
+                {% if person.previous_company_reported %}
+                <p class="previous-company">
+                    Previously: {{ person.previous_company_reported }}
+                </p>
+                {% endif %}
+
+                {% if person.profile_url %}
+                <a href="{{ person.profile_url }}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="linkedin-link">
+                    <i data-lucide="linkedin"></i>
+                    View LinkedIn Profile
+                </a>
+                {% endif %}
+            </div>
+
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+
+        <!-- DOMAINS -->
+        <section id="domains">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">BUSINESS EXPERTISE</span>
+                    <h2>Business Domains</h2>
+                </div>
+            </div>
+
+            <div class="domain-grid">
+
+                {% for domain in domains %}
+                <article class="domain-card">
+                    <div class="domain-icon">✦</div>
+
+                    <h3>{{ domain.name }}</h3>
+
+                    <p>{{ domain.description }}</p>
+                </article>
+                {% endfor %}
+
+            </div>
+
+        </section>
+
+
+        <!-- PROGRAMS -->
+        <section id="programs">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EDUCATION & SERVICES</span>
+                    <h2>Programs & Services</h2>
+                </div>
+            </div>
+
+            <div class="program-grid">
+
+                {% for program in programs %}
+                <article class="program-card">
+
+                    <span class="tag">PROGRAM</span>
+
+                    <h3>{{ program.name }}</h3>
+
+                    <p>{{ program.format }}</p>
+
+                    <p>
+                        Duration:
+                        {{ program.duration or "Not specified" }}
+                    </p>
+
+                    <div class="topic-list">
+                        {% for topic in program.topics %}
+                        <span>{{ topic }}</span>
+                        {% endfor %}
+                    </div>
+
+                    <a href="{{ program.url }}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="profile-link">
+                        Explore Program ↗
+                    </a>
+
+                </article>
+                {% endfor %}
+
+            </div>
+
+        </section>
+
+
+        <!-- CAREER OUTCOMES -->
+        <section id="students">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">LEARNER SUCCESS</span>
+                    <h2>Career Outcomes</h2>
+                </div>
+            </div>
+
+            <div class="chart-grid">
+                <div class="chart-card">
+                    <h3>Learner Demographics</h3>
+                    <canvas id="demographicChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Company Performance Metrics</h3>
+                    <canvas id="metricsChart"></canvas>
+                </div>
+            </div>
+
+            <div class="table-card">
+                <h3>Placement Examples</h3>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Position</th>
+                                <th>Organization</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            {% for learner in learners %}
+                            <tr>
+                                <td>{{ learner.name }}</td>
+                                <td>{{ learner.role }}</td>
+                                <td>{{ learner.employer }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SOCIAL -->
+        <section id="social">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">ONLINE PRESENCE</span>
+                    <h2>Social Media & Links</h2>
+                </div>
+            </div>
+
+            <div class="social-grid">
+
+                {% for name, link in social.items() %}
+                    {% if link is string and link.startswith("http") %}
+                    <a class="social-card"
+                       href="{{ link }}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <span>{{ name | replace("_", " ") | title }}</span>
+                        <strong>Visit ↗</strong>
+                    </a>
+                    {% endif %}
+                {% endfor %}
+
+            </div>
+
+        </section>
+
+
+        <!-- CERTIFICATIONS -->
+        <section id="certifications">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">CREDENTIALS</span>
+                    <h2>Certifications & Partnerships</h2>
+                </div>
+            </div>
+
+            <div class="domain-grid">
+                {% for item in certifications %}
+                <div class="domain-card">
+                    <h3>{{ item.name }}</h3>
+                    <p>{{ item.type }}</p>
+                </div>
+                {% endfor %}
+            </div>
+
+        </section>
+
+
+        <!-- SOURCES -->
+        <section id="sources">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">RESEARCH REFERENCES</span>
+                    <h2>Information Sources</h2>
+                </div>
+            </div>
+
+            <div class="source-list">
+                {% for source in sources %}
+                <a href="{{ source.url }}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="source-row">
+
+                    <div>
+                        <strong>{{ source.title }}</strong>
+                        <small>{{ source.url }}</small>
+                    </div>
+
+                    <span>↗</span>
+                </a>
+                {% endfor %}
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>
+                {{ company.name }} · Company Intelligence Dashboard
+            </p>
+            <small>
+                Data sourced from publicly available information.
+                Company-reported statistics are not independently audited.
+            </small>
+        </footer>
+
+    </main>
+</div>
+
+<!-- SERVER DATA PASSED TO CHARTS -->
+<script id="chart-data" type="application/json">
+{
+    "demographics": {{ demographics | tojson }},
+    "metrics": {{ metrics | tojson }}
+}
+</script>
+
+<script src="{{ url_for('static', path='app.js') }}"></script>
+
+</body>
+</html>
