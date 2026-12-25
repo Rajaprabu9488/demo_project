@@ -6,9 +6,8 @@ from fastapi import FastAPI, Request, HTTPException
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-BASE_DIR = Path(__file__).resolve().parent.parent /'project_1'
+BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_FILE = BASE_DIR / "company.json"
-print(BASE_DIR)
 
 app = FastAPI(
     title="Company Intelligence Dashboard",
